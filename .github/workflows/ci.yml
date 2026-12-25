@@ -21,7 +21,8 @@ jobs:
       # The files written by a script are the ones it writes.
       - run: npm run data && npm run cases && git diff --exit-code
   python:
-    runs-on: ubuntu-latest
+    # The last image that has Python 3.9.
+    runs-on: ubuntu-24.04
     strategy:
       matrix:
         python: ["3.9", "3.14"]
