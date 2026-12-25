@@ -1,0 +1,6 @@
+*.json linguist-generated
+fixtures/names.json -linguist-generated
+js/src/data.ts linguist-generated
+rust/src/data.rs linguist-generated
+go/data.go linguist-generated
+python/nameplease/_data.py linguist-generated

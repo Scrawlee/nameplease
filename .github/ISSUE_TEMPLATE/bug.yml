@@ -1,0 +1,37 @@
+name: Bug
+description: A real name is refused, a disguise gets in, or an error should not be there
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Issues are public: do not post the full name of a private person, one word of it is enough.
+        A vulnerability is reported [in private](https://github.com/Scrawlee/nameplease/security/advisories/new).
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      options: [JavaScript, Python, Rust, Go]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: nameplease 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: name
+    attributes:
+      label: The name, and the options
+      description: Pasted as text. If it holds invisible characters, their code points help (U+200C).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What nameplease says, and what you expected
+      description: For a real name, tell the language it comes from
+    validations:
+      required: true

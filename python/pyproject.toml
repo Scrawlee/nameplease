@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nameplease"
+version = "0.1.0"
+description = "Check and clean the names people show: real letters of every living script in, styled fonts, zalgo, emoji and invisible characters out."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Scrawlee" }]
+keywords = ["display name", "name", "validation", "unicode", "sanitize", "zalgo", "homoglyph"]
+classifiers = ["Programming Language :: Python :: 3", "Topic :: Text Processing", "Typing :: Typed"]
+
+[project.urls]
+Repository = "https://github.com/Scrawlee/nameplease"
+
+[tool.hatch.build.targets.wheel]
+packages = ["nameplease"]
+
+[tool.hatch.build.targets.sdist]
+include = ["nameplease", "README.md", "LICENSE"]

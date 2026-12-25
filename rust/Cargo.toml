@@ -1,0 +1,18 @@
+[package]
+name = "nameplease"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Check and clean the names people show: real letters of every living script in, styled fonts, zalgo, emoji and invisible characters out."
+license = "MIT"
+repository = "https://github.com/Scrawlee/nameplease"
+readme = "README.md"
+keywords = ["name", "validation", "unicode", "sanitize", "homoglyph"]
+categories = ["text-processing", "internationalization"]
+include = ["src/**", "README.md", "LICENSE"]
+
+[dependencies]
+unicode-normalization = "0.1.24"
+
+[dev-dependencies]
+serde_json = "1"
